@@ -1,0 +1,274 @@
+@charset "UTF-8";
+/* CSS Document */
+body {
+	width: 100%;
+	margin: 0;
+	padding: 0;
+	background-color: #0000bd;
+}
+
+header {
+	width: 100%;
+	height: 100px;
+	float: left;
+	/*background-image: linear-gradient(#000000, transparent); */
+}
+nav {
+	width: 100%;
+	height: 25px;
+	float: right;
+	background-color: transparent;
+	margin-top: 35px;
+	margin-right: 50px;
+	font-size: 20px;
+	text-align: right;
+}
+
+nav ul {
+	list-style-type: none;
+	margin: 0;
+	height: auto;
+	padding: 0;
+	margin-top: -3px;
+}
+nav li {
+	display: inline;
+	padding: 20px;
+}
+nav a {
+	color: #ffffff;
+	text-decoration: none;
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 18px;
+	font-weight: 200;
+}
+nav a:hover {
+	color: #c107cc;
+	text-decoration: none;
+	font-style: italic;
+	font-weight: 500;
+	transition: all 0.1s ease-in-out;
+	-webkit-transition: all 0.1s ease-in-out;
+	-moz-transition: all 0.1s ease-in-out;
+}
+nav a.active {
+	color: #c107cc;
+	font-style: italic;
+	font-weight: 500;
+}
+#container {
+	margin: 50px;
+	width: 100%;
+	height: auto;
+}
+#container h1 {
+	color: #ffffff;
+	text-decoration: dotted;
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 45px;
+	font-weight: 500;
+}
+#container2 {
+	margin: 50px;
+	width: fit-content;
+	height: auto;
+}
+#container2 p {
+	color: #ffffff;
+	text-decoration: none;
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 18px;
+	font-weight: 100;
+}
+.column {
+  float: left;
+  width: 19%;
+height: auto;
+  padding-right: 5px;
+	padding-bottom: 50px
+}
+#container2 a {
+	color: #ffffff;
+	text-decoration:underline;
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 18px;
+	font-weight: 200;
+}
+
+#resume {
+	margin-left: 20px;
+	margin-right: 20px;
+	width: 100%;
+	display: inline-block;
+}
+#experience {
+	float: inline-start;
+	position: relative;
+	width: 60%;
+}
+#resume h1 {
+	color: #ffffff;
+	text-decoration: none;
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 30px;
+	font-weight: 400;
+}
+#experience ul {
+	list-style-type: none;
+	height: auto;
+}
+#resume h2 {
+	color: #ffffff;
+	text-decoration: none;
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 22px;
+	font-weight: 420;
+	padding: 5px;
+}
+#resume h3 {
+	color: #ffffff;
+	text-decoration: none;
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 18px;
+	font-style: italic;
+	font-weight: 300;
+}
+#resume li {
+	color: #ffffff;
+	text-decoration: none;
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 15px;
+	font-weight: 200;
+}
+#skills {
+	margin-left: 10px;
+	float: inline-end;
+	width: 30%;
+	position: relative;
+}
+#skills ul {
+	list-style-type: none;
+	height: auto;
+}
+#skills li {
+	color: #ffffff;
+	text-decoration: none;
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 15px;
+	font-weight: 200;
+}
+#funfacts {
+	float: left;
+	margin-left: 50px;
+}
+#funfacts h1 {
+	color: #ffffff;
+	text-decoration: none;
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 30px;
+	font-weight: 400;
+}
+#funfacts ol {
+	float: left;
+	margin-left: 30px;
+}
+#funfacts li {
+	color: #ffffff;
+	text-decoration: none;
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 18px;
+	font-weight: 200;
+	padding: 10px;
+}
+
+#funfacts li:hover {
+	color: #c107cc;
+	text-decoration: none;
+	font-style: italic;
+	font-weight: 500;
+	transition: all 0.1s ease-in-out;
+	-webkit-transition: all 0.1s ease-in-out;
+	-moz-transition: all 0.1s ease-in-out;
+}
+#funfacts a {
+	color: #ffffff;
+	text-decoration: none;
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 18px;
+	font-weight: 200;
+}
+#funfacts a:hover {
+	color: #07cc5f;
+	text-decoration: none;
+	font-style: italic;
+	font-weight: 500;
+	transition: all 0.1s ease-in-out;
+	-webkit-transition: all 0.1s ease-in-out;
+	-moz-transition: all 0.1s ease-in-out;
+}
+#box , #box2 {
+	float: left;
+	height: auto;
+	width: 80%;
+	margin-left: 50px;
+}
+#box h1{
+	color: #ffffff;
+	text-decoration: dotted;
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 45px;
+	font-weight: 500;
+}
+#box2, #box p {
+	color: #ffffff;
+	text-decoration: none;
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 18px;
+	font-weight: 100;
+	padding-bottom: 20px;
+}
+.column1 {
+	float: left;
+	width: 25%;
+	height: auto;
+	padding-right: 30px;
+	padding-bottom: 50px
+}
+table, td, th {
+	border: 1px solid #ffffff;
+	padding: 10px 30px;
+	border-collapse: collapse;	
+}
+th {
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 18px;
+	font-weight: 500;
+	color: #ffffff;
+}
+td {
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 15px;
+	font-weight: 200;
+	color: #ffffff;
+}
+img {
+	border-radius: 5%;
+}
+#foodpic {
+	margin-left: 50px;
+}
+
+footer {
+	width: 100%;
+	height: 50px;
+	color: #ffffff;
+	text-decoration: none;
+	font-family: "IBM Plex Mono", monospace;
+	font-size: 18px;
+	font-weight: 200;
+	float: right;
+	margin-right: 50px;
+	text-align: right;
+	position: relative;
+	padding-top: 20px;
+}
